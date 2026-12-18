@@ -1,48 +1,27 @@
-# Hi, I'm Ed 👋  
+### Ed Wray
 
-🎓 Computer Science student at the **University of Southampton**.  
-⚡ Passionate about **distributed systems and high-performance infrastructure**.  
-🔬 Building projects from **bare-metal microcontrollers** to **large-scale distributed file systems**.  
-💡 Always learning new paradigms - from **functional programming in Haskell** to **concurrent Go pipelines**.  
+I use computers to answer questions. 
+---
+
+#### Selected work
+
+| | |
+|---|---|
+| **[SLURM Scheduler Simulator](https://github.com/EdWrayy/SLURM-Scheduler-Simulator)** · Python | Replays real job traces from the Iridis X HPC cluster to test how scheduling heuristics for ML workloads trade off energy, utilisation and disruption. |
+| **[Distributed File System](https://github.com/EdWrayy/DistributedFileSystem)** · Java | Replication, rebalancing and recovery from node failures, pushed under simulated load until it breaks. |
+| **[HTTPS on a Pico](https://github.com/EdWrayy/Pico-W-Flashcard-Display)** · C | A full TLS handshake and certificate check on a Raspberry Pi Pico, streaming live data to a tiny OLED screen. |
+| **[PCQL](https://github.com/EdWrayy/QueryingLanguageInterpreter)** · Haskell | A small functional query language for CSV files, with its own parser and SQL-style joins. |
 
 ---
 
-## 🚀 Featured Projects
-- 🔹 [**SLURM Scheduler Simulator**](https://github.com/EdWrayy/SLURM-Scheduler-Simulator)  
-  Designed a simulator for the Iridis X HPC to evaluate scheduling heuristics.
+#### Toolkit
 
-- 🔹 [**Bare-Metal HTTPS Flashcard Display (C on RP2040)**](https://github.com/EdWrayy/Pico-W-Flashcard-Display)  
-  Implemented TLS handshake + certificate validation on the Raspberry Pi Pico, streaming live data to an OLED display under tight resource limits.
+`Python` `Go` `Java` `C` `C++` `Haskell` · `Kubernetes` `Docker` `Linux` · `LLM agents`
 
-- 🔹 [**Distributed File System (Java)**](https://github.com/EdWrayy/DistributedFileSystem)  
-  Multi-threaded storage with replication, rebalancing, and fault tolerance.  
+<br>
 
-- 🔹 [**PCQL – CSV Query Language (Haskell)**](https://github.com/EdWrayy/QueryingLanguageInterpreter)  
-  Custom parser + functional query language supporting SQL-like joins, maps, and Cartesian products on CSV data.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdWrayy&layout=compact&theme=tokyonight&hide_border=true" height="140" />
 
 ---
 
-## 🛠️ Skills
-
-**Languages:** Go, Java, C, C++, Python, Haskell  
-**Concepts:** Distributed systems, networking, concurrency, low-level programming, probability & statistics  
-**Tools:** Git, Docker, Kubernetes, Linux, CI/CD  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EdWrayy&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdWrayy&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
-
----
-
-## 🌐 Connect
-- 📧 [Email](mailto:edjwray@icloud.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/edjwray/)  
-- 🌍 [Website](https://edjwray.com)  
-
----
-
-⭐️ *Always looking for opportunities to push the limits of what’s possible with code.*  
+[email](mailto:edjwray@icloud.com) · [linkedin](https://www.linkedin.com/in/edjwray/)
