@@ -6,6 +6,9 @@ I use computers to answer questions.
 
 ### Selected work
 
+**[Reasoning vs Ethics](https://github.com/EdWrayy/reasoning-vs-ethics)** · `Python`
+Empirically tests whether giving language models more reasoning budget changes the ethical decisions they make.
+
 **[SLURM Scheduler Simulator](https://github.com/EdWrayy/SLURM-Scheduler-Simulator)** · `Python`
 Replays real job traces from the Iridis X HPC cluster to test how scheduling heuristics for ML workloads trade off energy, utilisation and disruption.
 
